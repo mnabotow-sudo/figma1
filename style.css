@@ -291,7 +291,6 @@ body {
   height: 80px;
   object-fit: contain;
   margin-bottom: 24px;
-  background-color: #e0e0e0; 
 }
 
 .service-card-title {
@@ -440,5 +439,175 @@ body {
 
   .testimonials-dots {
     margin-top: 32px;
+  }
+}
+
+.contact {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 100px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 64px;
+  border-top: 1px solid #e4e4e4;
+}
+
+.contact-info {
+  max-width: 420px;
+}
+
+.contact-title {
+  font-size: 36px;
+  line-height: 1.25;
+  color: #0f241d;
+  margin-bottom: 16px;
+}
+
+.contact-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #767676;
+  margin-bottom: 32px;
+}
+
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #69b99d;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.contact-button:hover {
+  background-color: #56a187;
+}
+
+.contact-btn-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  background-color: #e0e0e0; 
+  border-radius: 4px;
+}
+
+
+.contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-item-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 4px;
+}
+
+.contact-link,
+.contact-text {
+  font-size: 16px;
+  color: #767676;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  color: #0f241d;
+}
+
+@media (max-width: 550px) {
+  .contact {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 60px 16px;
+    gap: 40px;
+  }
+
+  .contact-title {
+    font-size: 28px;
+  }
+}
+
+.footer {
+  width: 100%;
+  background-color: #69b99d;
+  padding: 64px 20px;
+}
+
+.footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-logo-link {
+  display: inline-block;
+  width: fit-content;
+}
+
+.footer-logo-img {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.footer-copy,
+.footer-rights {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #ffffff;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-social-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain; 
+  border-radius: 4px;
+}
+
+@media (max-width: 550px) {
+  .footer {
+    padding: 48px 16px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
   }
 }
