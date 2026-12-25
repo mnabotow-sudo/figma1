@@ -1,0 +1,352 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 1200px;
+    font-family: Arial, sans-serif;
+    color: #3d3d3d;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.content {
+    width: 1128px;
+    margin: 0 auto;
+}
+
+
+.header {
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #55b089;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 48px;
+    height: 40px;
+}
+
+.phone {
+    color: #888;
+    margin-right: 24px;
+}
+
+.account {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #55b089;
+    font-weight: bold;
+}
+
+.account:hover {
+    background-color: #e5f2ec;
+}
+
+
+
+nav {
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navigation a {
+    position: relative;
+    padding: 15px 0;
+    color: #777;
+}
+
+.navigation a:hover {
+    color: #55b089;
+}
+
+.navigation .active {
+    border-bottom: 3px solid #55b089;
+}
+
+
+
+.about {
+    height: 440px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-text {
+    padding-top: 70px;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+h1 {
+    font-size: 52px;
+    margin-bottom: 40px;
+}
+
+.about p {
+    line-height: 28px;
+    margin-bottom: 28px;
+}
+
+.team {
+    width: 520px;
+    height: 390px;
+    align-self: flex-end;
+}
+
+main {
+    background-color: #f9f8fe;
+    padding: 100px 0;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.card {
+    width: 552px;
+    height: 552px;
+    border-radius: 16px;
+    padding-top: 40px;
+    text-align: center;
+    font-size: 22px;
+    line-height: 32px;
+
+}
+
+.card-image {
+    display: block;
+    width: 360px;
+    height: 360px;
+    margin: 40px auto 0;
+}
+
+.large {
+    position: relative;
+    width: 1128px;
+}
+
+.pink {
+    background-color: #ffe2da;
+}
+
+.green {
+    background-color: #dfefe9;
+}
+
+.yellow {
+    background-color: #fff2cc;
+}
+
+.purple {
+    background-color: #e7e7fd;
+}
+
+.money {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 320px;
+    height: 380px;
+}
+
+.phone-image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 340px;
+    height: 380px;
+}
+
+form {
+    width: 254px;
+    margin: 34px auto 0;
+    padding: 18px 16px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h3 {
+    font-size: 20px;
+    line-height: 24px;
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-size: 11px;
+    line-height: 16px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+button {
+    width: 100%;
+    height: 44px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.enter {
+    border: none;
+    background-color: #55b089;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.government {
+    border: 1px solid #eee;
+    background-color: white;
+    color: #55b089;
+}
+
+.enter:hover {
+    background-color: #449a75;
+}
+
+
+
+.salary {
+    text-align: left;
+}
+
+.salary p {
+    padding-left: 40px;
+}
+
+.coin {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 450px;
+    height: 350px;
+}
+
+.date {
+    position: absolute;
+    right: 30px;
+    top: 30px;
+    width: 530px;
+    height: 490px;
+}
+
+.questions {
+    background-color: #dfefe9;
+    padding: 70px 0;
+}
+
+.question-content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 220px;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.questions p {
+    color: #666;
+    line-height: 28px;
+}
+
+.call {
+    width: 168px;
+    height: 168px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+footer {
+    padding-top: 60px;
+    padding-bottom: 40px;
+    font-size: 15px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contacts {
+    width: 260px;
+}
+
+.contacts p {
+    margin-top: 20px;
+}
+
+.contacts .account {
+    margin-top: 24px;
+}
+
+.footer-links {
+    width: 230px;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: 24px;
+    line-height: 24px;
+}
+
+.footer-links a:hover {
+    color: #55b089;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #eee;
+    margin-top: 40px;
+    padding-top: 24px;
+    font-size: 13px;
+    color: #999;
+}
+ .phone-image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 340px;
+    height: 380px;
+    object-fit: contain;
+}
